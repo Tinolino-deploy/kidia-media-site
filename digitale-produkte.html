@@ -36,7 +36,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 @media(max-width:880px){.nl a:not(.btn){display:none}}@media(max-width:480px){.lg span{display:none}.nl .btn{padding:0 16px}}
 </style>
 <nav><div class="wrap"><a class="lg" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13.5" fill="none" stroke="#8fd3ff" stroke-width="1.5"/><path d="M10 8v14M10 15l8-7M12.5 13l6 9" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>KIDIA Media <span>Akademie</span></a>
-<div class="nl"><a href="#paket">Kurspaket</a><a href="#lehrplan">Lehrplan</a><a href="#rechner">Ihr Gewinn</a><a href="#fuerwen">Für wen</a><a href="#faq">FAQ</a><a class="btn p" href="#preise">Platz sichern</a></div></div></nav>
+<div class="nl"><a href="#paket">Kurspaket</a><a href="#lehrplan">Lehrplan</a><a href="#rechner">Rechenbeispiel</a><a href="#fuerwen">Für wen</a><a href="#faq">FAQ</a><a class="btn p" href="#preise">Platz sichern</a></div></div></nav>
 <style>
 .hero{background:radial-gradient(1200px 700px at 78% 40%,#163f6b 0%,var(--sea) 55%);color:#fff;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:clamp(56px,7vw,96px)}
@@ -178,7 +178,7 @@ input[type=range]{width:100%;accent-color:#ff5c8a;height:44px}
 @media(max-width:760px){.pcs{grid-template-columns:1fr}}
 </style>
 <section class="band pr" id="preise"><div class="wrap">
-<div class="eb" style="color:var(--sky)">Kursplatz</div><h2>Günstiger als ein Monat Agentur.</h2>
+<div class="eb" style="color:var(--sky)">Kursplatz</div><h2>Ihr Wissen. Ihr eigenes Produkt.</h2>
 <div class="pcs">
 <div class="pc f"><div class="t">Einmalzahlung · beliebteste Wahl</div><div class="a">997 €</div><div class="s">inkl. MwSt. · sofortiger Download</div>
 <ul><li>Kurs-App und Handbuch mit 11 Lektionen</li><li>103 Profi-Prompts</li><li>Produkt-Kalkulator, Launch-Plan, Arbeitsbuch</li><li>Abschlusstest und Teilnahmebescheinigung</li><li>Lizenz für 1 Person</li></ul>
@@ -240,8 +240,8 @@ var W=[["Woche 1","Tag 1–7","Markt, Idee & Preis","Produktarten, Ideen aus Ihr
 $('wk').innerHTML=W.map(function(w){return '<div class="w"><div class="d">'+esc(w[1])+'<span>'+esc(w[0])+'</span></div><div><h3>'+esc(w[2])+'</h3><p>'+esc(w[3])+'</p></div></div>'}).join('');
 var F=[["Brauche ich ein fertiges Thema?","Nein. Lektion 1 und 2 helfen Ihnen, aus Ihren Stärken Ideen zu entwickeln und die Nachfrage zu prüfen, bevor Sie Zeit investieren."],["Brauche ich Technik- oder Programmierkenntnisse?","Nein. Sie arbeiten mit kostenlosen Werkzeugen wie KI-Chats, Canva oder Google Docs. Die Verkaufsseite stellen Sie kostenlos online."],["Kostet mich das Startbudget?","Nein. Digistore24 hat keine Grundgebühr, es fallen nur Gebühren pro Verkauf an. Eine eigene Domain (wenige Euro im Jahr) ist optional."],["Verdiene ich damit garantiert Geld?","Nein, und seriöse Anbieter versprechen das auch nicht. Sie lernen, ein gutes Produkt zu bauen, die Nachfrage zu prüfen und es bekannt zu machen. Wie viel Sie verkaufen, hängt von Ihrem Thema und Ihrer Umsetzung ab."],["Wie viel Zeit brauche ich?","30–45 Minuten am Tag für 30 Tage, plus Schreibzeit für Ihr Produkt."],["Wie erhalte ich den Kurs?","Direkt nach der Bestellung über Digistore24 erhalten Sie den Download des kompletten Kurspakets, auch bei Ratenzahlung."],["Bekomme ich eine Rechnung?","Ja. Digistore24 stellt als Verkäufer automatisch eine ordnungsgemäße Rechnung aus."]];
 $('fqx').innerHTML=F.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>'}).join('');
-var N=[["KI-Profi in 30 Tagen","ChatGPT, Claude &amp; Co. sicher und gewinnbringend im Beruf einsetzen. Jetzt verfügbar."],["Instagram &amp; Reels mit KI","Reichweite und Kunden ohne Agentur. Jetzt verfügbar."],["TikTok für Unternehmen mit KI","Kunden, Verkäufe und Nachwuchs gewinnen. Jetzt verfügbar."]];
-$('ngx').innerHTML=N.map(function(n){var u=n[0].indexOf('KI-Profi')===0?'index.html':n[0].indexOf('Instagram')===0?'instagram.html':'tiktok.html';return '<div><small><a href="'+u+'" style="color:inherit">Jetzt ansehen →</a></small><h3>'+n[0]+'</h3><p>'+n[1]+'</p></div>'}).join('');
+var N=[["KI-Profi in 30 Tagen","ChatGPT, Claude und Co. sicher und gewinnbringend im Beruf einsetzen.","index.html"],["Instagram und Reels mit KI","Reichweite und Kunden ohne Agentur.","instagram.html"],["TikTok für Unternehmen mit KI","Kunden, Verkäufe und Nachwuchs gewinnen.","tiktok.html"],["Affiliate-Marketing mit KI","Ehrlich empfehlen, Vertrauen aufbauen, Provisionen verdienen.","affiliate-marketing.html"],["Freelancer mit KI","Positionierung, Preise, erste Kunden und saubere Verträge.","freelancer.html"],["YouTube-Kanal mit KI","Nische, Skript, Schnitt, Analytics und Monetarisierung.","youtube.html"],["Rücken stark","12-Wochen-Programm für Beweglichkeit, Kraft und einen rückenfreundlichen Alltag.","ruecken.html"]];
+$('ngx').innerHTML=N.map(function(n){return '<div><small><a href="'+n[2]+'" style="color:inherit">Jetzt ansehen →</a></small><h3>'+esc(n[0])+'</h3><p>'+esc(n[1])+'</p></div>'}).join('');
 var h=$('h'),r=$('r'),fmt=function(n){return Math.round(n).toLocaleString('de-DE')};
 var up=function(){var hv=+h.value,rv=+r.value,net=rv-(rv-rv/1.19)-(Math.min(rv,400)*0.079+Math.max(rv-400,0)*0.049+1);$('ho').textContent=String(hv);$('ro').textContent=fmt(rv)+' €';$('ov').textContent=fmt(net*hv)+' €';$('oh').textContent=net.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' € pro Verkauf nach Umsatzsteuer und Digistore24-Gebühr'};
 h.addEventListener('input',up);r.addEventListener('input',up);up();
