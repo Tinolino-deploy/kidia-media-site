@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partnerprogramm · KIDIA Media Akademie</title>
+<meta name="description" content="Affiliate-Partnerprogramm der KIDIA Media Akademie: 50 % Provision auf alle Premium-Programme über Digistore24, automatische Freischaltung, Promolinks und Werbetexte.">
+<meta name="robots" content="index,follow">
+<style>
+/* VOICE: souverän, ruhig, teuer – eine Privatakademie, kein Ramschkurs
+IDEA: ein Kartentisch bei Nacht – Programme liegen wie Seekarten-Tafeln auf tiefem Meerblau
+PICTURE: das Kurspaket als echte, gestapelte Objekte (Handbuch, Bibliothek, Urkunde) im Lichtkegel
+COLOUR and TYPE: Tiefsee #0a2540, Himmel #8fd3ff, Weiß, Signalrosa #ff5c8a sparsam; Systemgrotesk, sehr leicht und sehr groß
+LAYOUT: drei Bänder auf einer Achse, großzügige Luft, ein klarer Weg zu zwei Preisoptionen */
+:root{color-scheme:light dark;--sea:#0a2540;--sea2:#0e2f52;--sky:#8fd3ff;--pink:#ff5c8a;--bg:light-dark(#f6f8fb,#06182b);--ink:light-dark(#0a2540,#eaf3fb);--mut:light-dark(#4a5d75,#9fb4c9);--card:light-dark(#ffffff,#0c2340);--line:light-dark(#dde5ee,#1b3a5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "SF Pro Text","Segoe UI Variable Text","Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"SF Pro Display","Segoe UI Variable Display","Segoe UI",Inter,system-ui,sans-serif;line-height:1.05;letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px);font-weight:300}h3{font-size:21px;font-weight:600}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}.band{padding:clamp(64px,9vw,128px) 0}
+.eb{font-size:15px;font-weight:600;color:var(--pink);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;background:#fff;color:var(--sea);font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.p{background:var(--pink);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+a:focus-visible,.btn:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+nav{position:sticky;top:0;z-index:30;background:rgba(10,37,64,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.lg{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:600;font-size:17px}.lg span{color:var(--sky);font-weight:400}
+.nl{display:flex;align-items:center;gap:28px}.nl a{color:#c8dbee;text-decoration:none;font-size:15px}.nl a:hover{color:#fff}.nl .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:880px){.nl a:not(.btn){display:none}}.lg,.nl .btn{white-space:nowrap}@media(max-width:520px){.lg span{display:none}.nl .btn{padding:0 16px}}
+.hero{background:radial-gradient(1200px 700px at 78% 40%,#163f6b 0%,var(--sea) 55%);color:#fff}
+.hero .wrap{padding-block:clamp(64px,8vw,112px)}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:200;color:#fff;margin-bottom:24px;max-width:15ch}.hero h1 b{font-weight:700}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);color:#c8dbee;max-width:640px;margin:0 0 34px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(143,211,255,.18);border-radius:22px;overflow:hidden;margin-top:56px}
+.kp div{background:rgba(10,37,64,.72);padding:26px 24px}.kp b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:300;color:#fff;letter-spacing:-.02em}.kp span{color:#9fb4c9;font-size:14.5px}
+@media(max-width:820px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:900px){.g3{grid-template-columns:1fr}}
+.bx{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}.bx p{color:var(--mut);margin:0}
+.bx .n{font-size:14px;font-weight:700;color:var(--pink);margin-bottom:10px;display:block}
+.tb{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;font-size:16px}
+.tb th,.tb td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line)}.tb th{font-size:14px;color:var(--mut);font-weight:600}.tb tr:last-child td{border-bottom:0}
+.idb{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 26px;margin:0 0 30px}
+.idb label{font-weight:600}.idb input{flex:1 1 220px;min-height:50px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:0 16px}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}@media(max-width:900px){.pg{grid-template-columns:1fr}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;scroll-margin-top:96px}
+.pc:target{box-shadow:0 0 0 2px var(--pink)}
+.ph{display:flex;justify-content:space-between;gap:10px;margin-bottom:14px;font-size:13.5px}.code{font-weight:700;color:var(--pink)}.pid{color:var(--mut)}
+.pc p{color:var(--mut);margin:0 0 16px}
+.pc dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 18px;font-size:15.5px}.pc dt{color:var(--mut)}.pc dd{margin:0}
+.lk{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:11px 0;font-size:14.5px}
+.lk span{color:var(--mut)}.lk code{font:13.5px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}.lk a{color:var(--ink);overflow-wrap:anywhere}
+.lk a,.lk code{grid-column:2 / span 2}.lk code{grid-column:2}
+.cp{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13.5px/1 inherit;cursor:pointer}.cp:hover{border-color:var(--pink)}
+.pc details{border-top:1px solid var(--line);padding-top:12px;margin-top:4px}.pc summary{cursor:pointer;font-weight:600;font-size:15px}.pc .tx{margin:10px 0 0;font-size:15px}
+.ct2{background:var(--sea);color:#fff;text-align:center}.ct2 h2{color:#fff}.ct2 p{color:#c8dbee;max-width:640px;margin:0 auto 28px}.ct2 a.btn{margin:6px}
+.lg2{max-width:880px}.lg2 h2{font-size:32px;font-weight:400}.lg2 p{color:var(--mut);font-size:15.5px;margin:0 0 10px}
+footer{background:#051424;color:#7f99b4;font-size:14.5px;padding:36px 0}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}footer a{color:#c8dbee;text-decoration:none;margin-left:18px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="lg" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.5" fill="none" stroke="#8fd3ff" stroke-width="1.5"/><path d="M10 8v14M10 15l8-7M12.5 13l6 9" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>KIDIA Media <span>Partnerprogramm</span></a>
+<div class="nl"><a href="#provision">Provision</a><a href="#vorteile">Vorteile</a><a href="#produkte">Produkte & Links</a><a href="#kontakt">Kontakt</a><a class="btn p" href="#produkte">Promolinks holen</a></div></div></nav>
+<header class="hero"><div class="wrap">
+<div class="eb">Für Affiliates und Partner</div>
+<h1>Empfehlen Sie Premium. <b>Verdienen Sie 50 %.</b></h1>
+<p class="lead">Die KIDIA Media Akademie bietet hochwertige Online-Programme zu KI, Business und Gesundheit. Als Partner erhalten Sie 50 % Provision auf jede Zahlung – über Digistore24 abgerechnet und ausgezahlt.</p>
+<a class="btn p" href="#produkte">Zu den Promolinks</a> <a class="btn o" href="#kontakt">Fragen stellen</a>
+<div class="kp"><div><b>50 %</b><span>Provision auf alle Premium-Programme</span></div><div><b>997 €</b><span>Verkaufspreis, alternativ 3 × 349 €</span></div><div><b>Sofort</b><span>automatische Freischaltung als Partner</span></div><div><b>12</b><span>Produkte in 3 Themenwelten</span></div></div>
+</div></header>
+
+<section class="band" id="provision"><div class="wrap">
+<div class="eb">Provision</div><h2>Klare Konditionen.</h2>
+<table class="tb"><thead><tr><th>Produkt</th><th>Preis</th><th>Ihre Provision</th></tr></thead><tbody>
+<tr><td>Premium-Programme K01–K11</td><td>997 € Einmalzahlung oder 3 × 349 € Ratenzahlung</td><td><b>50 %</b> auf die Einmalzahlung und auf jede der drei Raten</td></tr>
+<tr><td>KI-Werkzeugkasten für Handwerksbetriebe (E20)</td><td>39 € Einmalzahlung</td><td><b>40 %</b></td></tr>
+</tbody></table>
+<p style="color:var(--mut);margin-top:16px;font-size:15px">Die Provision berechnet Digistore24 auf Basis des Nettoumsatzes gemäß der Digistore24-Abrechnung. Abrechnung, Auszahlung und Provisionsgutschriften laufen vollständig über Ihr Digistore24-Konto. Affiliate-Empfehlungsprovisionen (Partner werben Partner) bieten wir derzeit nicht an.</p>
+</div></section>
+
+<section class="band" id="vorteile" style="padding-top:0"><div class="wrap">
+<div class="eb">Ihre Vorteile</div><h2>Warum sich die Partnerschaft lohnt.</h2>
+<div class="g3">
+<div class="bx"><span class="n">01 · Hohe Provision pro Verkauf</span><h3>Premium-Preis, Premium-Provision</h3><p>Bei 997 € Verkaufspreis und 50 % Provision bringt schon ein einzelner Verkauf einen deutlichen Betrag – auch bei Ratenzahlung, denn Sie sind an allen drei Raten beteiligt.</p></div>
+<div class="bx"><span class="n">02 · Sofort startklar</span><h3>Automatische Freischaltung</h3><p>Sie werden als Partner automatisch angenommen und können Ihren Promolink direkt nutzen. Keine Wartezeit, kein Bewerbungsprozess.</p></div>
+<div class="bx"><span class="n">03 · Weniger Stornos</span><h3>Ehrliche, hochwertige Produkte</h3><p>Umfangreiche Programmpakete mit App, Handbuch, Arbeitsbuch und Werkzeugen, ohne Einkommensversprechen und mit klarem Lieferumfang auf jeder Verkaufsseite.</p></div>
+<div class="bx"><span class="n">04 · Starke Verkaufsseiten</span><h3>Gebaut für Conversion</h3><p>Jede Verkaufsseite zeigt Lieferumfang, Lehrplan, FAQ und interaktive Rechner. Schnell, mobil optimiert und ohne störende Tracking-Banner.</p></div>
+<div class="bx"><span class="n">05 · Zuverlässige Abwicklung</span><h3>Alles über Digistore24</h3><p>Zahlung, Rechnung, Auslieferung per Download und Provisionsauszahlung übernimmt Digistore24. Sie kümmern sich nur ums Empfehlen.</p></div>
+<div class="bx"><span class="n">06 · Breite Zielgruppen</span><h3>KI, Business und Gesundheit</h3><p>Von Berufstätigen über Selbstständige bis zu Menschen, die fitter werden wollen: Für fast jede Community passt ein Programm.</p></div>
+</div></div></section>
+
+<section class="band" id="produkte" style="padding-top:0"><div class="wrap">
+<div class="eb">Produkte, Promolinks und Werbemittel</div><h2>Alles, was Sie zum Bewerben brauchen.</h2>
+<p style="color:var(--mut);max-width:720px;margin:0 0 26px">Tragen Sie Ihre Digistore24-ID ein, dann erscheinen alle Promolinks fertig zum Kopieren. Ihre ID finden Sie in Digistore24 oben rechts im Konto-Menü. Als Werbemittel nutzen Sie die Verkaufsseiten, die Kurztexte unten und gern eigene Inhalte – bitte ohne Heils- oder Einkommensversprechen.</p>
+<div class="idb"><label for="aid">Ihre Digistore24-ID</label><input id="aid" placeholder="z. B. maxmuster" autocomplete="off" spellcheck="false"></div>
+<div class="pg">
+<article class="pc" id="k01"><div class="ph"><span class="code">K01</span><span class="pid">Produkt-ID 783061</span></div>
+<h3>KI-Profi in 30 Tagen</h3><p>ChatGPT, Claude und Co. sicher und gewinnbringend im Beruf einsetzen – 30-Tage-Programm mit Teilnahmebescheinigung zur KI-Kompetenz (EU-KI-Verordnung, Art. 4).</p>
+<dl><dt>Zielgruppe</dt><dd>Berufstätige, Selbstständige, Teams</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="783061">https://www.checkout-ds24.com/redir/783061/IHRE-ID/</code><button type="button" class="cp" data-pid="783061">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/index.html">kidia-akademie.pages.dev/index.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/783061">checkout-ds24.com/product/783061</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „KI-Profi in 30 Tagen“ von KIDIA Media: ChatGPT, Claude und Co. sicher und gewinnbringend im Beruf einsetzen – 30-Tage-Programm mit Teilnahmebescheinigung zur KI-Kompetenz (EU-KI-Verordnung, Art. 4). Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k02"><div class="ph"><span class="code">K02</span><span class="pid">Produkt-ID 783091</span></div>
+<h3>Instagram und Reels mit KI</h3><p>Reichweite und Kunden ohne Agentur: Profil, Reels, Redaktionsplan und Anfragen mit KI-Unterstützung.</p>
+<dl><dt>Zielgruppe</dt><dd>Selbstständige, kleine Betriebe, Creator</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="783091">https://www.checkout-ds24.com/redir/783091/IHRE-ID/</code><button type="button" class="cp" data-pid="783091">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/instagram.html">kidia-akademie.pages.dev/instagram.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/783091">checkout-ds24.com/product/783091</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Instagram und Reels mit KI“ von KIDIA Media: Reichweite und Kunden ohne Agentur: Profil, Reels, Redaktionsplan und Anfragen mit KI-Unterstützung. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k03"><div class="ph"><span class="code">K03</span><span class="pid">Produkt-ID 783613</span></div>
+<h3>TikTok für Unternehmen mit KI</h3><p>Kunden, Verkäufe und Nachwuchs über TikTok gewinnen – mit fertigen Formaten und KI-Workflows.</p>
+<dl><dt>Zielgruppe</dt><dd>Unternehmen, Handwerk, Ausbildungsbetriebe</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="783613">https://www.checkout-ds24.com/redir/783613/IHRE-ID/</code><button type="button" class="cp" data-pid="783613">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/tiktok.html">kidia-akademie.pages.dev/tiktok.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/783613">checkout-ds24.com/product/783613</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „TikTok für Unternehmen mit KI“ von KIDIA Media: Kunden, Verkäufe und Nachwuchs über TikTok gewinnen – mit fertigen Formaten und KI-Workflows. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k04"><div class="ph"><span class="code">K04</span><span class="pid">Produkt-ID 783754</span></div>
+<h3>Digitale Produkte mit KI</h3><p>Aus eigenem Wissen ein digitales Produkt machen und über Digistore24 verkaufen.</p>
+<dl><dt>Zielgruppe</dt><dd>Experten, Coaches, Quereinsteiger</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="783754">https://www.checkout-ds24.com/redir/783754/IHRE-ID/</code><button type="button" class="cp" data-pid="783754">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/digitale-produkte.html">kidia-akademie.pages.dev/digitale-produkte.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/783754">checkout-ds24.com/product/783754</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Digitale Produkte mit KI“ von KIDIA Media: Aus eigenem Wissen ein digitales Produkt machen und über Digistore24 verkaufen. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k05"><div class="ph"><span class="code">K05</span><span class="pid">Produkt-ID 784088</span></div>
+<h3>Affiliate-Marketing mit KI</h3><p>Ehrlich empfehlen, Vertrauen aufbauen, Provisionen verdienen – ohne leere Einkommensversprechen.</p>
+<dl><dt>Zielgruppe</dt><dd>Einsteiger ins Online-Business</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="784088">https://www.checkout-ds24.com/redir/784088/IHRE-ID/</code><button type="button" class="cp" data-pid="784088">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/affiliate-marketing.html">kidia-akademie.pages.dev/affiliate-marketing.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/784088">checkout-ds24.com/product/784088</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Affiliate-Marketing mit KI“ von KIDIA Media: Ehrlich empfehlen, Vertrauen aufbauen, Provisionen verdienen – ohne leere Einkommensversprechen. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k06"><div class="ph"><span class="code">K06</span><span class="pid">Produkt-ID 784091</span></div>
+<h3>Freelancer mit KI</h3><p>Positionierung, Preise, erste Kunden und saubere Verträge für den Start als Freelancer.</p>
+<dl><dt>Zielgruppe</dt><dd>Angestellte mit Wechselwunsch, neue Selbstständige</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="784091">https://www.checkout-ds24.com/redir/784091/IHRE-ID/</code><button type="button" class="cp" data-pid="784091">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/freelancer.html">kidia-akademie.pages.dev/freelancer.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/784091">checkout-ds24.com/product/784091</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Freelancer mit KI“ von KIDIA Media: Positionierung, Preise, erste Kunden und saubere Verträge für den Start als Freelancer. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k07"><div class="ph"><span class="code">K07</span><span class="pid">Produkt-ID 784093</span></div>
+<h3>YouTube-Kanal mit KI</h3><p>Nische, Skript, Schnitt, Analytics und Monetarisierung – Schritt für Schritt zum eigenen Kanal.</p>
+<dl><dt>Zielgruppe</dt><dd>Einsteiger, Unternehmer, Creator</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="784093">https://www.checkout-ds24.com/redir/784093/IHRE-ID/</code><button type="button" class="cp" data-pid="784093">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/youtube.html">kidia-akademie.pages.dev/youtube.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/784093">checkout-ds24.com/product/784093</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „YouTube-Kanal mit KI“ von KIDIA Media: Nische, Skript, Schnitt, Analytics und Monetarisierung – Schritt für Schritt zum eigenen Kanal. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k08"><div class="ph"><span class="code">K08</span><span class="pid">Produkt-ID 784094</span></div>
+<h3>Rücken stark</h3><p>12-Wochen-Heimprogramm für Beweglichkeit, Kraft und einen rückenfreundlichen Alltag. Ersetzt keine ärztliche Beratung.</p>
+<dl><dt>Zielgruppe</dt><dd>Menschen mit Sitzjobs, Einsteiger</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="784094">https://www.checkout-ds24.com/redir/784094/IHRE-ID/</code><button type="button" class="cp" data-pid="784094">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/ruecken.html">kidia-akademie.pages.dev/ruecken.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/784094">checkout-ds24.com/product/784094</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Rücken stark“ von KIDIA Media: 12-Wochen-Heimprogramm für Beweglichkeit, Kraft und einen rückenfreundlichen Alltag. Ersetzt keine ärztliche Beratung. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k09"><div class="ph"><span class="code">K09</span><span class="pid">Produkt-ID 784443</span></div>
+<h3>Pilates und Mobility zu Hause</h3><p>90-Tage-Programm auf der Matte, ohne Geräte: Körpermitte, Beweglichkeit und Körpergefühl.</p>
+<dl><dt>Zielgruppe</dt><dd>Einsteiger und Wiedereinsteiger</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="784443">https://www.checkout-ds24.com/redir/784443/IHRE-ID/</code><button type="button" class="cp" data-pid="784443">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/pilates.html">kidia-akademie.pages.dev/pilates.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/784443">checkout-ds24.com/product/784443</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Pilates und Mobility zu Hause“ von KIDIA Media: 90-Tage-Programm auf der Matte, ohne Geräte: Körpermitte, Beweglichkeit und Körpergefühl. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k10"><div class="ph"><span class="code">K10</span><span class="pid">Produkt-ID 797480</span></div>
+<h3>Ganzheitlich abnehmen ohne Diät-Frust</h3><p>16-Wochen-System: satt essen, mehr bewegen, Gewicht dauerhaft halten – ohne Verbote und Crash-Diäten.</p>
+<dl><dt>Zielgruppe</dt><dd>Erwachsene mit Übergewicht ohne Essstörung</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="797480">https://www.checkout-ds24.com/redir/797480/IHRE-ID/</code><button type="button" class="cp" data-pid="797480">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/abnehmen.html">kidia-akademie.pages.dev/abnehmen.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/797480">checkout-ds24.com/product/797480</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Ganzheitlich abnehmen ohne Diät-Frust“ von KIDIA Media: 16-Wochen-System: satt essen, mehr bewegen, Gewicht dauerhaft halten – ohne Verbote und Crash-Diäten. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="k11"><div class="ph"><span class="code">K11</span><span class="pid">Produkt-ID 797482</span></div>
+<h3>Kraft und Fitness ab 40</h3><p>12-Wochen-Programm: Muskelaufbau sicher und effektiv zu Hause, mit Sicherheits-Check und Fortschrittstests.</p>
+<dl><dt>Zielgruppe</dt><dd>Frauen und Männer ab 40</dd><dt>Preis</dt><dd>997 € oder 3 × 349 €</dd><dt>Ihre Provision</dt><dd><b>50 % auf jede Zahlung, auch auf alle 3 Raten</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="797482">https://www.checkout-ds24.com/redir/797482/IHRE-ID/</code><button type="button" class="cp" data-pid="797482">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/kraft-ab-40.html">kidia-akademie.pages.dev/kraft-ab-40.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/797482">checkout-ds24.com/product/797482</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „Kraft und Fitness ab 40“ von KIDIA Media: 12-Wochen-Programm: Muskelaufbau sicher und effektiv zu Hause, mit Sicherheits-Check und Fortschrittstests. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article><article class="pc" id="e20"><div class="ph"><span class="code">E20</span><span class="pid">Produkt-ID 783038</span></div>
+<h3>KI-Werkzeugkasten für Handwerksbetriebe</h3><p>50 sofort nutzbare KI-Vorlagen für Angebote, Kundenkommunikation, Bewertungen und Organisation im Handwerk.</p>
+<dl><dt>Zielgruppe</dt><dd>Handwerksbetriebe</dd><dt>Preis</dt><dd>39 € Einmalzahlung</dd><dt>Ihre Provision</dt><dd><b>40 % pro Verkauf</b></dd></dl>
+<div class="lk"><span>Ihr Promolink</span><code data-pid="783038">https://www.checkout-ds24.com/redir/783038/IHRE-ID/</code><button type="button" class="cp" data-pid="783038">Kopieren</button></div>
+<div class="lk"><span>Verkaufsseite</span><a href="https://kidia-akademie.pages.dev/werkzeugkasten.html">kidia-akademie.pages.dev/werkzeugkasten.html</a></div>
+<div class="lk"><span>Bestellformular</span><a href="https://www.checkout-ds24.com/product/783038">checkout-ds24.com/product/783038</a></div>
+<details><summary>Kurztext zum Kopieren</summary><p class="tx">Ich empfehle das Programm „KI-Werkzeugkasten für Handwerksbetriebe“ von KIDIA Media: 50 sofort nutzbare KI-Vorlagen für Angebote, Kundenkommunikation, Bewertungen und Organisation im Handwerk. Alle Infos und Inhalte: [Ihr Promolink]</p></details>
+</article>
+</div></div></section>
+
+<section class="band ct2" id="kontakt"><div class="wrap">
+<h2>Fragen zur Partnerschaft?</h2>
+<p>Schreiben Sie uns oder rufen Sie an. Wir helfen bei Werbemitteln, Texten und Aktionen und antworten in der Regel innerhalb von zwei Werktagen.</p>
+<a class="btn p" href="mailto:Tinostuerzebecher@web.de?subject=Partnerprogramm%20KIDIA%20Media">Tinostuerzebecher@web.de</a> <a class="btn o" href="tel:+493350869276">0335 0869276</a>
+</div></section>
+
+<section class="band" id="impressum"><div class="wrap lg2">
+<h2>Impressum</h2>
+<p><b>Angaben gemäß § 5 DDG</b><br>KIDIA Media, Inhaber Tino Stürzebecher<br>Magdeburger Straße 6, 15234 Frankfurt (Oder), Deutschland</p>
+<p><b>Telefon:</b> <a href="tel:+493350869276">0335 0869276</a><br><b>E-Mail:</b> <a href="mailto:Tinostuerzebecher@web.de">Tinostuerzebecher@web.de</a></p>
+<p><b>Verantwortlich für den Inhalt:</b> Tino Stürzebecher, Anschrift wie oben</p>
+<p><b>Verkauf:</b> Unsere digitalen Produkte verkauft die Digistore24 GmbH, St.-Godehard-Straße 32, 31139 Hildesheim, als Wiederverkäufer.</p>
+<p>Datenschutz: siehe <a href="index.html#datenschutz">Datenschutzerklärung</a>.</p>
+</div></section>
+<footer><div class="wrap"><span>© 2026 KIDIA Media · Frankfurt (Oder)</span><span><a href="index.html">Akademie</a><a href="#impressum">Impressum</a><a href="index.html#datenschutz">Datenschutz</a></span></div></footer>
+<script>
+(function(){
+var inp=document.getElementById('aid');var K='kidia_aid';
+function upd(){var v=(inp.value||'').trim().replace(/[^A-Za-z0-9_.-]/g,'');document.querySelectorAll('code[data-pid]').forEach(function(c){c.textContent='https://www.checkout-ds24.com/redir/'+c.dataset.pid+'/'+(v||'IHRE-ID')+'/';});try{localStorage.setItem(K,v)}catch(e){}}
+try{inp.value=localStorage.getItem(K)||''}catch(e){}
+inp.addEventListener('input',upd);upd();
+document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var c=document.querySelector('code[data-pid="'+b.dataset.pid+'"]');var t=c.textContent;var done=function(){b.textContent='Kopiert';setTimeout(function(){b.textContent='Kopieren'},1500)};if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}})});
+})();
+</script>
+</body>
+</html>
