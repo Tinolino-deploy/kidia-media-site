@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kidia-akademie.pages.dev/sitemap.xml
