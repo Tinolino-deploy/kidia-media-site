@@ -113,7 +113,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 <div><span>Unangenehme Mails zu Verzögerungen</span><span>Freundliche, klare Kundenkommunikation</span></div>
 <div><span>Offene Rechnungen, die liegen bleiben</span><span>Zahlungserinnerungen im richtigen Ton</span></div>
 <div><span>Bewertungen bleiben unbeantwortet</span><span>Professionelle Antworten, auch auf Kritik</span></div>
-<div><span>Stellenanzeigen, die niemand liest</span><span>Texte, die Bewerber wirklich ansprechen</span></div>
+<div><span>Stellenanzeigen, die niemand liest</span><span>Texte, die Bewerber gezielt ansprechen</span></div>
 </div></div></section>
 <style>
 .pk{background:var(--sea);color:#eaf3fb}.pk h2{color:#fff}
@@ -259,7 +259,7 @@ var W=[["1","Vorlagen 1–8","Angebote & Kalkulation","Angebotstexte, Leistungsb
 $('wk').innerHTML=W.map(function(w){return '<div class="w"><div class="d">'+esc(w[1])+'<span>'+esc(w[0])+'</span></div><div><h3>'+esc(w[2])+'</h3><p>'+esc(w[3])+'</p></div></div>'}).join('');
 var F=[["Brauche ich technische Vorkenntnisse?","Nein. Wenn Sie eine E-Mail schreiben können, können Sie die Vorlagen nutzen. Der Schnellstart erklärt alles in 5 Minuten."],["Brauche ich ein kostenpflichtiges KI-Abo?","Nein. Die kostenlosen Versionen von ChatGPT, Claude oder Gemini reichen aus."],["Sind die Texte rechtlich geprüft?","Die Vorlagen liefern Entwürfe. Preise, Fristen und rechtliche Formulierungen prüfen Sie wie gewohnt selbst; das ist keine Rechtsberatung."],["Wie erhalte ich den Werkzeugkasten?","Direkt nach der Bestellung über Digistore24 als PDF-Download."],["Bekomme ich eine Rechnung?","Ja. Digistore24 stellt als Verkäufer automatisch eine ordnungsgemäße Rechnung aus."]];
 $('fqx').innerHTML=F.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>'}).join('');
-var N=[["KI-Profi in 6 Monaten", "6-Monats-Programm: ChatGPT, Claude und Co. sicher und gewinnbringend im Beruf einsetzen."], ["Instagram &amp; Reels mit KI", "Reichweite und Kunden ohne Agentur. Jetzt verfügbar."], ["TikTok für Unternehmen mit KI", "6-Monats-Programm: Kunden, Verkäufe und Nachwuchs gewinnen."]];
+var N=[["KI-Profi in 6 Monaten", "6-Monats-Programm: ChatGPT, Claude und Co. sicher und gezielt im Beruf einsetzen."], ["Instagram &amp; Reels mit KI", "Reichweite und Kunden ohne Agentur. Jetzt verfügbar."], ["TikTok für Unternehmen mit KI", "6-Monats-Programm: Schritt für Schritt zur TikTok-Strategie für Ihr Unternehmen."]];
 $('ngx').innerHTML=N.map(function(n){var u=n[0].indexOf('KI-Profi')===0?'index.html':n[0].indexOf('Instagram')===0?'instagram.html':'tiktok.html';return '<div><small><a href="'+u+'" style="color:inherit">Jetzt ansehen →</a></small><h3>'+n[0]+'</h3><p>'+n[1]+'</p></div>'}).join('');
 var h=$('h'),r=$('r'),fmt=function(n){return Math.round(n).toLocaleString('de-DE')};
 var up=function(){var hv=+h.value,rv=+r.value,y=hv*46;$('ho').textContent=String(hv);$('ro').textContent=fmt(rv)+' €';$('ov').textContent=fmt(y*rv)+' €';$('oh').textContent=fmt(y)+' Stunden pro Jahr'};
